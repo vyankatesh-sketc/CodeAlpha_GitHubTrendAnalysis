@@ -1,0 +1,59 @@
+============================================================
+GITHUB TRENDING TECH ANALYSIS - EDA REPORT
+============================================================
+
+Total rows scraped: 56
+Columns: ['repo_name', 'description', 'language', 'total_stars', 'total_forks', 'stars_in_period', 'time_range']
+
+Missing values per column:
+repo_name          0
+description        0
+language           0
+total_stars        0
+total_forks        0
+stars_in_period    0
+time_range         0
+dtype: int64
+
+Duplicate (repo_name, time_range) rows: 0
+Repos with no listed language: 0 (0.0%)
+
+--- Most Frequent Languages Among Trending Repos ---
+language
+TypeScript    17
+Python        16
+Rust           7
+JavaScript     3
+Go             2
+C#             2
+CSS            2
+C++            2
+Assembly       1
+Shell          1
+Name: count, dtype: int64
+
+--- Star & Fork Statistics (overall) ---
+         total_stars   total_forks  stars_in_period
+count      56.000000     56.000000        56.000000
+mean    38950.482143   4489.946429      6943.089286
+std     72205.952317   7353.458260      7413.022402
+min      1561.000000     99.000000        66.000000
+25%      9995.500000    821.000000      1033.500000
+50%     23784.000000   2192.500000      4412.500000
+75%     42203.500000   5014.500000     12103.250000
+max    530911.000000  50216.000000     27748.000000
+
+--- Top 5 Fastest-Growing Repos (by stars_in_period) ---
+                       repo_name    language time_range  stars_in_period
+42         calesthio/OpenMontage      Python    monthly            27748
+39  DeusData/codebase-memory-mcp           C    monthly            22464
+53       Panniantong/Agent-Reach      Python    monthly            22184
+32   MadsLorentzen/ai-job-search  TypeScript    monthly            22183
+36                 stablyai/orca  TypeScript    monthly            20972
+
+Correlation (total_stars vs total_forks): 0.974
+
+--- Top Language Per Time Range ---
+daily: Rust (4 repos)
+weekly: Python (7 repos)
+monthly: TypeScript (7 repos)

@@ -1,0 +1,57 @@
+repo_name,description,language,total_stars,total_forks,stars_in_period,time_range
+block/buzz,A hive mind communication platform,Rust,7248,579,2162,daily
+koala73/worldmonitor,"Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",TypeScript,71854,10820,3175,daily
+shiyu-coder/Kronos,Kronos: A Foundation Model for the Language of Financial Markets,Python,33132,5653,401,daily
+Pumpkin-MC/Pumpkin,Empowering everyone to host fast and efficient Minecraft servers.,Rust,8978,617,565,daily
+citrolabs/ego-lite,The best browser for both you and your AI agents work in parallel.,JavaScript,1767,99,247,daily
+chrislgarry/Apollo-11,Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.,Assembly,71142,7923,592,daily
+diegosouzapw/OmniRoute,"Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors",TypeScript,27402,3588,1929,daily
+ComposioHQ/awesome-claude-skills,"A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",Python,69518,7860,636,daily
+earthtojake/text-to-cad,"A collection of agent skills for CAD, robotics and hardware design",JavaScript,10064,1107,230,daily
+agegr/pi-web,Web UI for the pi coding agent,TypeScript,2417,333,315,daily
+alibaba/open-code-review,"Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",Go,11677,807,180,daily
+ruvnet/RuView,"π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",Rust,85296,11379,1708,daily
+likec4/likec4,"Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code",TypeScript,4745,325,472,daily
+Automattic/harper,"Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",Rust,12411,463,624,daily
+jellyfin/jellyfin,The Free Software Media System - Server Backend & API,C#,54765,5169,66,daily
+tirth8205/code-review-graph,"Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",Python,25918,2434,6257,weekly
+Nutlope/hallmark,"Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",CSS,16337,821,5797,weekly
+MoonshotAI/kimi-code,Kimi Code CLI — The Starting Point for Next-Gen Agents,TypeScript,4817,708,1610,weekly
+koala73/worldmonitor,"Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",TypeScript,71854,10820,9054,weekly
+1jehuang/jcode,The most intelligent agent harness for code,Rust,11029,1205,2586,weekly
+HKUDS/DeepTutor,DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.,Python,29414,3878,2661,weekly
+PrismML-Eng/Bonsai-demo,Bonsai Demo,Shell,1984,197,553,weekly
+ibelick/ui-skills,Skills for Design Engineers,TypeScript,6185,269,2139,weekly
+diegosouzapw/OmniRoute,"Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors",TypeScript,27402,3588,8673,weekly
+MoonshotAI/kimi-cli,Kimi Code CLI is your next CLI agent.,Python,10710,1249,1528,weekly
+agegr/pi-web,Web UI for the pi coding agent,TypeScript,2417,333,1050,weekly
+earendil-works/pi,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",TypeScript,76435,9406,4495,weekly
+Robbyant/lingbot-map,A feed-forward 3D foundation model for reconstructing scenes from streaming data,Python,15142,1564,4435,weekly
+apache/ossie,"Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data",Python,1561,181,764,weekly
+Shubhamsaboo/awesome-llm-apps,"100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",Python,126974,18722,4390,weekly
+codecrafters-io/build-your-own-x,Master programming by recreating your favorite technologies from scratch.,Markdown,530911,50216,4964,weekly
+kvcache-ai/ktransformers,A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizations,Python,18956,1482,1507,weekly
+MadsLorentzen/ai-job-search,"The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",TypeScript,25900,8451,22183,monthly
+usestrix/strix,Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.,Python,43765,4519,17842,monthly
+diegosouzapw/OmniRoute,"Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors",TypeScript,27402,3588,19755,monthly
+catchorg/Catch2,"A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, C++17 and later (C++11 support is in v2.x branch, and C++03 on the Catch1.x branch)",C++,21301,3355,984,monthly
+stablyai/orca,"Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and VPS.",TypeScript,27536,1957,20972,monthly
+Zackriya-Solutions/meetily,"Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai -https://meetily.ai) is the #1 Self-hosted, Open-source Ai meeting note taker for macOS & Windows. Understand How to write meeting minutes",Rust,26317,2651,13587,monthly
+ogulcancelik/herdr,agent multiplexer that lives in your terminal.,Rust,20056,1316,13100,monthly
+DeusData/codebase-memory-mcp,"High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies.",C,34640,2674,22464,monthly
+kunchenguid/no-mistakes,git push no-mistakes,Go,6977,537,5370,monthly
+asgeirtj/system_prompts_leaks,"Extracted system prompts from Anthropic - Claude Fable 5, Opus 4.8, Claude Code, Claude Design. OpenAI - ChatGPT GPT-5.6, Codex GPT-5.6, GPT-5.5. Google - Gemini 3.5 Flash, 3.1 Pro, Antigravity. xAI - Grok, Cursor, Copilot, VS Code, Perplexity, and more. Updated regularly.",JavaScript,60081,9789,14994,monthly
+calesthio/OpenMontage,"World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",Python,41683,4963,27748,monthly
+alibaba/page-agent,JavaScript in-page GUI agent. Control web interfaces with natural language.,TypeScript,27631,2428,8657,monthly
+Robbyant/lingbot-map,A feed-forward 3D foundation model for reconstructing scenes from streaming data,Python,15142,1564,7873,monthly
+Nutlope/hallmark,"Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",CSS,16337,821,12692,monthly
+simplex-chat/simplex-chat,"SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",Haskell,18950,1188,7880,monthly
+iOfficeAI/OfficeCLI,"OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",C#,21668,1445,13655,monthly
+ocornut/imgui,Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies,C++,74983,11932,1079,monthly
+wonderwhy-er/DesktopCommanderMCP,"This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",TypeScript,8779,969,2694,monthly
+HKUDS/Vibe-Trading,"""Vibe-Trading: Your Personal Trading Agent""",Python,26988,4392,13875,monthly
+OpenCut-app/OpenCut,The open-source CapCut alternative,TypeScript,78169,7802,19270,monthly
+interviewstreet/hiring-agent,AI agent to evaluate and score resumes.,Python,6497,1127,4897,monthly
+Panniantong/Agent-Reach,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",Python,60245,4845,22184,monthly
+bradautomates/claude-video,"Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",Python,9790,1041,7386,monthly
+JCodesMore/ai-website-cloner-template,Clone any website with one command using AI coding agents,TypeScript,29928,4288,11907,monthly
